@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Cadastro usuário</h1>
+    <form action="teste.php" method="get">
+        <fieldset>
+            <legend>1 Dados pessoais</legend>
+
+            <label for="">Nome:</label>
+            <input type="text" name=""  id="nome">
+
+            <label for="email"> E-mail:</label>
+            <input type="email" name="" id="email">
+
+            <label for="senha">Senha</label>
+            <input type="password" name="" id="confirmarsenha">
+
+            <label for="Idade"></label>
+
+            <input type="radio" name="idade" id="acima de 17">
+            <label for="acima de 17">Acima de 17</label>
+
+            <input type="radio" name="idade" id="abaixo de 17" value="Abaixo ou igual a 17">
+            <label for="abaixo de 17">Abaixo ou igual a 17</label>
+
+
+        </fieldset>
+
+        <fieldset>
+            <legend>2 Perfil</legend>
+
+            <label for="descricao">Descrição:</label>
+            <textarea name="txtDescrição" id="descricao"></textarea>
+
+            <label for="">Perfil trabalho:</label>
+            <select name="pefiltrabalho" id="">
+                <option value="frontend">Front-End Develope</option>
+                <option value="backEnd">Back-End Developer</option>
+                <option value="prototipador">Prototipador</option>
+            </select><br>
+
+            <label for="">Interesses:</label>
+
+            <input type="checkbox" name="interesse1" id="program" value="programador">
+            <label for="program">Programador</label>
+
+            <input type="checkbox" name="interesse2" id="desi" value="design">
+            <label for="desi">Design</label>
+
+            <input type="checkbox" name="interesse3" id="anali" value="analista">
+            <label for="anali">Analista</label>
+        </fieldset>
+
+        <input type="submit" value="Enviar dados">
+    </form>
+</body>
+</html>

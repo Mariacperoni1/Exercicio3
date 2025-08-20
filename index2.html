@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="teste.php" method=" get">
+        <fieldset>
+    
+            <legend>Cadastro Cliente</legend>
+            <input type="radio" name="language" id="html" value="html">
+            <label for="html">HTML</label><br>
+            <input type="radio" name="language1" id="css" value="CSS">
+            <label for="css">CSS</label><br>
+            <input type="radio" name="language3" id="javascript" value="JavaScript">
+            <label for="javascript">JavaScript</label><br>
+
+            <input type="checkbox" name="Veículo" id="veiculo1" value="Bike">
+            <label for="veiculo1">Bike</label> <br>
+
+            <input type="checkbox" name="Veículo2" id="veiculo2" value="Carro">
+            <label for="veiculo2">Carro</label> <br>
+
+            <input type="checkbox" name="Veículo3" id="veiculo3" value="Barco">
+            <label for="veiculo3">Barco</label> <br>
+
+            <input list="browser" name="browser" name="browser">
+            <datalist id="browser">
+                <option value="Edge"></option>
+                <option value="FireFox"></option>
+                <option value="Chorme"></option> 
+                <option value="Opera"></option>
+                <option value="Safari"></option>
+                <option value="Thor"></option>
+
+            </datalist><br>
+
+            <select name="Carros" id="">
+                <option value="volvo">Volvo</option>
+                <option value="bmw">Bmw</option>
+                <option value="chinelo">Chinelo</option>
+
+            </select> <br>
+            <textarea name="txtsugestao" id="sugestao" rows="4" cols="15">
+                Bmw anda mais que volvo
+            </textarea> <br>
+            <label for="login">Login</label>
+            <input type="text"name = "" id="login" autofocus placeholder="digite aqui seu Login"><br>
+
+            <label for="">nome completo</label>
+            <input type="text" name=""id= "txtCompleto" required maxlength="30"></br>
+
+            <label for="txtQuantidade">Quantidade (1-5):</label>
+            <input type="text" name="" id="txtQuantidade" min="1" max="5"><br>
+
+            <label for="txtData">Data: </label>
+            <input type="date" name="txtData" id="" max="5"><br>
+            
+            <label for="txtHora">hora:</label>
+            <input type="time"name= "" id="txtHora">
+
+            <input type="submit" value="Enviar">
+        </fieldset>
+    </form>
+
+
+
+</body>
+</html>
